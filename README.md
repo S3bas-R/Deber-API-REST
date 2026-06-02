@@ -1,8 +1,8 @@
-# 📚 Student Management API
+# Student Management API
 
 Una API REST desarrollada con **Spring Boot**, **Kotlin** y **H2 Database** para gestionar estudiantes.
 
-## 📋 Requisitos del Proyecto
+## Requisitos del Proyecto
 
 - ✅ Proyecto creado correctamente con Spring Boot y Kotlin
 - ✅ Configuración correcta de H2
@@ -13,7 +13,7 @@ Una API REST desarrollada con **Spring Boot**, **Kotlin** y **H2 Database** para
 - ✅ Uso correcto de DTOs
 - ✅ Evidencia de pruebas y documentación
 
-## 🏗️ Estructura del Proyecto
+##️ Estructura del Proyecto
 
 ```
 src/main/kotlin/com/pucetec/students
@@ -31,7 +31,7 @@ src/main/kotlin/com/pucetec/students
 └── StudentsApplication.kt        # Aplicación principal
 ```
 
-## 🔧 Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 - **Spring Boot**: Framework principal
 - **Kotlin**: Lenguaje de programación
@@ -40,7 +40,7 @@ src/main/kotlin/com/pucetec/students
 - **JUnit 5**: Framework de pruebas
 - **Mockito**: Mock para pruebas unitarias
 
-## 📦 Dependencias Principales
+## Dependencias Principales
 
 ```kotlin
 dependencies {
@@ -56,7 +56,7 @@ dependencies {
 }
 ```
 
-## 🚀 Cómo Ejecutar el Proyecto
+## Cómo Ejecutar el Proyecto
 
 1. **Compilar**: `Build` → `Build Project` (Ctrl + F9)
 2. **Ejecutar**: Click derecho en `StudentsApplication.kt` → `Run 'StudentsApplicationKt'`
@@ -64,7 +64,7 @@ dependencies {
 
 La aplicación se ejecutará en: **http://localhost:8787**
 
-## 💾 Configuración de Base de Datos
+## Configuración de Base de Datos
 
 El archivo `application.yaml` está configurado con H2 en memoria:
 
@@ -91,7 +91,7 @@ Una vez que la aplicación está corriendo, puedes acceder a:
 - **Usuario**: `admin`
 - **Contraseña**: `admin`
 
-## 🔌 Endpoints de la API
+## Endpoints de la API
 
 ### 1. Crear un Estudiante
 
@@ -153,7 +153,7 @@ GET /api/students
 ]
 ```
 
-## 📊 Modelos de Datos
+## Modelos de Datos
 
 ### Entity: Student
 
@@ -188,7 +188,7 @@ data class StudentResponse(
 )
 ```
 
-## 🧪 Pruebas
+## Pruebas
 
 El proyecto incluye pruebas unitarias e integración:
 
@@ -199,8 +199,6 @@ Click derecho en la carpeta `src/test/kotlin` → `Run Tests in 'test'`
 O ejecuta las pruebas específicas:
 - Click derecho en `StudentServiceTest.kt` → `Run 'StudentServiceTest'`
 - Click derecho en `StudentControllerTest.kt` → `Run 'StudentControllerTest'`
-
-### Pruebas Incluidas
 
 #### StudentServiceTest
 - ✅ Crear estudiante exitosamente
@@ -214,21 +212,9 @@ O ejecuta las pruebas específicas:
 - ✅ GET /api/students - Lista vacía
 - ✅ POST /api/students - Crear sin email
 
-### Cobertura de Pruebas
 
-```
-StudentService.kt
-├── createStudent()        ✅ Probado
-└── getAllStudents()       ✅ Probado
 
-StudentController.kt
-├── createStudent()        ✅ Probado
-└── getAllStudents()       ✅ Probado
-
-StudentRepository.kt       ✅ Spring Data JPA (Automático)
-```
-
-## 🏛️ Arquitectura del Proyecto
+## ️ Arquitectura del Proyecto
 
 ### Flujo de Petición
 
@@ -269,7 +255,7 @@ Database (H2)
 5. **Entity Layer**
    - `Student`: Representación de la tabla en BD
 
-## 📝 Ejemplo Completo de Uso
+## Ejemplo Completo de Uso
 
 ### Crear un estudiante
 
@@ -277,8 +263,8 @@ Database (H2)
 curl -X POST http://localhost:8787/api/students \
   -H "Content-Type: application/json" \
   -d '{
-    "name": "Carlos López",
-    "email": "carlos@example.com"
+    "name": "Sebastian Rojas",
+    "email": "Srojas@gmail.com"
   }'
 ```
 
@@ -293,47 +279,9 @@ curl -X GET http://localhost:8787/api/students
 La aplicación utiliza SLF4J para logging. Se registran las siguientes operaciones:
 
 ```
-[INFO] Creating student Juan Pérez
+[INFO] Creating student Alan Brito
 [INFO] Saved student 1
 [INFO] Get all student list
 [INFO] Getting all students
 ```
-
-## 📦 Build y Empaquetado
-
-### Crear JAR ejecutable en IntelliJ IDEA
-
-1. `Build` → `Build Project`
-2. `Build` → `Build Artifacts...` → `students-0.0.1-SNAPSHOT.jar` → `Build`
-
-El JAR se generará en: `build/libs/students-0.0.1-SNAPSHOT.jar`
-
-### Ejecutar JAR
-
-```bash
-java -jar build/libs/students-0.0.1-SNAPSHOT.jar
-```
-
-## ✅ Criterios de Evaluación
-
-| Criterio | Estado | Puntos |
-|----------|--------|--------|
-| Proyecto creado correctamente con Spring Boot y Kotlin | ✅ | 1 |
-| Configuración correcta de H2 | ✅ | 1 |
-| Implementación correcta de la entidad `Student` | ✅ | 1 |
-| Implementación correcta del repository | ✅ | 1 |
-| Implementación correcta del service | ✅ | 2 |
-| Implementación correcta del controller | ✅ | 2 |
-| Uso correcto de DTOs | ✅ | 1 |
-| Evidencia de pruebas y documentación en README | ✅ | 1 |
-| **TOTAL** | **✅** | **10** |
-
-## 🤝 Contacto
-
-Para más información sobre este proyecto, consulta la documentación de Spring Boot:
-- [Spring Boot Documentation](https://spring.io/projects/spring-boot)
-- [Spring Data JPA](https://spring.io/projects/spring-data-jpa)
-- [H2 Database](https://www.h2database.com/)
-
----
 
